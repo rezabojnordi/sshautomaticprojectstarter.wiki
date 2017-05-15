@@ -1,1 +1,1 @@
-[http://imgur.com/a/WPFFe](http://imgur.com/a/WPFFe)
+![sshatomaticproject](http://imgur.com/9sEgI1B)
