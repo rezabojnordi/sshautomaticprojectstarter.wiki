@@ -1,1 +1,1 @@
-![sshatomaticproject](http://imgur.com/9sEgI1B)
+![](http://imgur.com/9sEgI1B)
